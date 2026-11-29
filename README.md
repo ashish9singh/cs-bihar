@@ -7,6 +7,7 @@
 This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/f9e4379c-945c-44e0-8236-adc8ca35877e
+
 https://ashish.cs-bihar.ai.studio/
 
 ## Run Locally
